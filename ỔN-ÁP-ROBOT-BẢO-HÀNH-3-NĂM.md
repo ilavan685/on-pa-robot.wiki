@@ -22,5 +22,7 @@ Lắp đặt: Đặt máy ở nơi thoáng mát, khô ráo, ít bụi bẩn và 
 Điện ra: Lấy từ cọc ĐIỆN RA (OUTPUT) hoặc từ ổ cắm trước mặt hoặc sau lưng máy đối với các thiết bị công suất nhỏ, sử dụng tạm thời.
 Tiếp đất: Cần có dây tiếp đất để nối vỏ máy với đất.
 Đóng điện để cấp nguồn vào ổn áp, bật CB hoặc công tắc của ổn áp. Đợi vài giây ổn áp sẽ có điện ra và đã sẵn sàng để sử dụng.
+
 [https://ilavan.com/p/on-ap-1-pha](https://ilavan.com/p/on-ap-1-pha)
+
 ******[on ap robot](https://ilavan.com/p/on-ap-robot)******
