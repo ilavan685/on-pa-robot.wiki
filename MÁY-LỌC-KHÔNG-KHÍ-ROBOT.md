@@ -22,5 +22,5 @@ RBA455 thích hợp sử dụng trong các căn phòng có diện tích đến 2
 
 _[https://ilavan.com/p/may-lam-mat-robot](https://ilavan.com/p/may-lam-mat-robot)_
 
-**[https://ilavan.com/s/may-loc-khong-khi-diet-khuan-robot-rba455]
+
 (https://ilavan.com/s/may-loc-khong-khi-diet-khuan-robot-rba455)**
