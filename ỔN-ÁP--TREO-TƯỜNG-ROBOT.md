@@ -1,4 +1,5 @@
 [ ỔN ÁP TREO TƯỜNG](https://ilavan.com/p/on-ap-treo-tuong)
+![ổn áp treo tường](https://ilavan.com/s/on-ap-1-pha-treo-tuong-10kva)
 
 Ổn định mạng lưới điện cho gia đình, dịch vụ, công nghiệp
 Công dụng quan trọng của ổn áp là ổn định điện áp đầu ra để cung cấp cho các thiết bị điện ở mức chuẩn danh định là 220V (1 pha). Ngoài ra một số loại ổn áp còn có khả năng bảo vệ cho các thiết bị dùng điện khi bị sự cố: quá tải, quá áp, ngắn mạch, sét đánh lan truyền trên đường điện…
